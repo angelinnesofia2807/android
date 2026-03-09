@@ -8,13 +8,7 @@
     android:background="@drawable/fondomain"
     android:id="@+id/main">
 
-    <!-- HEADER -->
 
-
-    <!-- BUSCADOR -->
-
-
-    <!-- CHIPS NIVEL -->
 
     <LinearLayout
         android:id="@+id/linearLayout10"
@@ -32,7 +26,7 @@
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintVertical_bias="0.0">
 
-        <!-- LOGO IZQUIERDA -->
+
         <ImageView
             android:id="@+id/logoAvi"
             android:layout_width="60dp"
@@ -42,7 +36,7 @@
             android:scaleType="centerInside"
             android:src="@drawable/gato" />
 
-        <!-- CONTENEDOR DEL TEXTO (CENTRADO REAL) -->
+
         <LinearLayout
             android:layout_width="0dp"
             android:layout_height="wrap_content"
@@ -99,7 +93,7 @@
             android:paddingStart="20dp"
             android:textSize="16sp" />
 
-        <!-- SPINNER DE NIVELES -->
+
         <Spinner
             android:id="@+id/spinnerNivel"
             android:layout_width="130dp"

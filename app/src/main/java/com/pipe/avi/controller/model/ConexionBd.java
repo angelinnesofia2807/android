@@ -1,4 +1,4 @@
-package com.pipe.avi.model;
+package com.pipe.avi.controller.model;
 
 import android.content.Context;
 import android.database.sqlite.SQLiteDatabase;

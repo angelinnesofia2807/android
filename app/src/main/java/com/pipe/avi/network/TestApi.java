@@ -1,8 +1,8 @@
 package com.pipe.avi.network;
 
-import com.pipe.avi.model.NextQuestionRequest;
-import com.pipe.avi.model.QuestionResponse;
-import com.pipe.avi.model.ResultResponse;
+import com.pipe.avi.controller.model.NextQuestionRequest;
+import com.pipe.avi.controller.model.QuestionResponse;
+import com.pipe.avi.controller.model.ResultResponse;
 import java.util.Map;
 import retrofit2.Call;
 import retrofit2.http.Body;

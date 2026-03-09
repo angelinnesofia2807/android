@@ -12,9 +12,9 @@ import androidx.appcompat.app.AppCompatActivity;
 
 import com.bumptech.glide.Glide;
 import com.pipe.avi.R;
-import com.pipe.avi.model.NextQuestionRequest;
-import com.pipe.avi.model.QuestionResponse;
-import com.pipe.avi.model.RiasecScores;
+import com.pipe.avi.controller.model.NextQuestionRequest;
+import com.pipe.avi.controller.model.QuestionResponse;
+import com.pipe.avi.controller.model.RiasecScores;
 import com.pipe.avi.network.ApiClient;
 import com.pipe.avi.network.TestApi;
 

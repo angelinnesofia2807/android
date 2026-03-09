@@ -12,7 +12,7 @@ import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsCompat;
 
 import com.pipe.avi.R;
-import com.pipe.avi.model.Aspirante;
+import com.pipe.avi.controller.model.Aspirante;
 import com.pipe.avi.network.AspirantesApi;
 import com.pipe.avi.network.RetrofitClient;
 

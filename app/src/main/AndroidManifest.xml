@@ -14,6 +14,12 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.AVI">
         <activity
+            android:name=".controller.ContrasenaActivity"
+            android:exported="false" />
+        <activity
+            android:name=".controller.EditarPerfilActivity"
+            android:exported="false" />
+        <activity
             android:name=".controller.PretestActivity"
             android:exported="false" />
         <activity
@@ -25,9 +31,6 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-        <activity
-            android:name=".controller.GetAspiranteActivity"
-            android:exported="false" />
         <activity
             android:name=".controller.Mapa"
             android:exported="false" />

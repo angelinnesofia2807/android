@@ -12,7 +12,7 @@ import android.widget.Toast;
 import androidx.appcompat.app.AppCompatActivity;
 
 import com.pipe.avi.R;
-import com.pipe.avi.model.ResultResponse;
+import com.pipe.avi.controller.model.ResultResponse;
 import com.pipe.avi.network.ApiClient;
 import com.pipe.avi.network.TestApi;
 

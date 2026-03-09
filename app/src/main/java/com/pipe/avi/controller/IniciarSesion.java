@@ -9,8 +9,8 @@ import android.widget.Toast;
 import androidx.appcompat.app.AppCompatActivity;
 
 import com.pipe.avi.R;
-import com.pipe.avi.model.LoginRequest;
-import com.pipe.avi.model.LoginResponse;
+import com.pipe.avi.controller.model.LoginRequest;
+import com.pipe.avi.controller.model.LoginResponse;
 import com.pipe.avi.network.AspirantesApi;
 import com.pipe.avi.network.RetrofitClient;
 

@@ -1,9 +1,9 @@
 package com.pipe.avi.network;
 
-import com.pipe.avi.model.AnswerRequest;
-import com.pipe.avi.model.NextQuestionRequest;
-import com.pipe.avi.model.QuestionResponse;
-import com.pipe.avi.model.UpdateScoreResponse;
+import com.pipe.avi.controller.model.AnswerRequest;
+import com.pipe.avi.controller.model.NextQuestionRequest;
+import com.pipe.avi.controller.model.QuestionResponse;
+import com.pipe.avi.controller.model.UpdateScoreResponse;
 
 import retrofit2.Call;
 import retrofit2.http.Body;
